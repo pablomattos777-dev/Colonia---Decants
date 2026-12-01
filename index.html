@@ -188,4 +188,13 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  if(typeof render==='function') render();
 })();
 </script>
+<script id="remove-khamrah-qahwa">
+(() => {
+ if(typeof products==='undefined'||!Array.isArray(products)) return;
+ for(let i=products.length-1;i>=0;i--){
+  if(/\bkhamrah\s+qa(?:hwa|wah|hwa[h]?)\b/i.test(String(products[i].name||''))) products.splice(i,1);
+ }
+ if(typeof render==='function') render();
+})();
+</script>
 </body></html>
