@@ -45,7 +45,7 @@
 
 </section>
 <dialog id="gallery-lightbox" aria-label="Foto ampliada de nuestros decants"><button type="button" class="gallery-close" aria-label="Cerrar foto">×</button><button type="button" class="gallery-prev" aria-label="Foto anterior">←</button><img alt=""><button type="button" class="gallery-next" aria-label="Foto siguiente">→</button><p aria-live="polite"></p></dialog>
-<section id="catalogo" class="catalog"><div class="section-head"><div><small></small><h2></h2><p id="productCount" hidden></p></div><label class="search-wrap"><span>⌕</span><input id="search" placeholder="Buscar perfume..."></label></div><div id="filters" class="filters"><button class="active" data-filter="all">Todos</button><button data-filter="Hombre">Hombre</button><button data-filter="Mujer">Mujer</button><button data-filter="Unisex">Unisex</button><button data-filter="Árabe">Árabes</button><button data-filter="Diseñador">Diseñador</button><button data-filter="Nicho">Nicho</button><button data-filter="Mykonos">Mykonos</button></div><div id="productGrid" class="grid"></div></section>
+<section id="catalogo" class="catalog"><div class="christmas-catalog-heading">✧ ❄ REGALÁ FRAGANCIAS ESTA NAVIDAD ❄ ✧</div><div class="section-head"><div><small></small><h2></h2><p id="productCount" hidden></p></div><label class="search-wrap"><span>⌕</span><input id="search" placeholder="Buscar perfume..."></label></div><div id="filters" class="filters"><button class="active" data-filter="all">Todos</button><button data-filter="Hombre">Hombre</button><button data-filter="Mujer">Mujer</button><button data-filter="Unisex">Unisex</button><button data-filter="Árabe">Árabes</button><button data-filter="Diseñador">Diseñador</button><button data-filter="Nicho">Nicho</button><button data-filter="Mykonos">Mykonos</button></div><div id="productGrid" class="grid"></div></section>
 <section class="promo-band"><div><small>PROMO ESPECIAL</small><h2>Llevando 4 o más decants,<br><em>otro va de regalo.</em></h2></div><a class="btn ghost" href="#catalogo">ELEGIR FRAGANCIAS →</a></section>
 <section id="decants" class="about"><div class="about-kicker">CD</div><div><small>¿QUÉ SON LOS DECANTS?</small><h2>Probá antes de invertir.</h2><p>Un decant es una fracción del perfume original colocada en un atomizador práctico. Una forma simple de descubrir, comparar y disfrutar más fragancias sin comprar el frasco completo.</p></div></section>
 </main>
@@ -141,4 +141,23 @@ body #inicio:after{content:"";position:absolute;inset:0;pointer-events:none;back
 .christmas-notice{background:#f9f0df;color:#63303a;border:1px solid #d6b67b;border-radius:12px;margin:12px auto;padding:12px 16px;text-align:center;font-size:14px;line-height:1.5}
 .christmas-notice b{color:#254b38}
 @media(max-width:620px){.christmas-notice{font-size:12px;margin:8px 0;padding:10px}body #inicio:before{height:14px}}
+</style><style id="christmas-catalog-2026">
+body #inicio .hero-actions a.btn.ghost{background:#f1d28e!important;color:#18372a!important;border:1px solid #fce6b4!important;opacity:1!important;visibility:visible!important;box-shadow:0 4px 18px #0004}
+body #inicio .hero-actions a.btn.ghost:hover{background:#ffe8b5!important}
+body{background:#10241d}
+body header{background:rgba(18,43,33,.97);border-bottom:1px solid #9c8050}
+body #catalogo{position:relative;background:radial-gradient(circle,#f6e4b629 1px,transparent 2px) 0 0/47px 53px,radial-gradient(ellipse at top,#304b37,#10241d 70%);border-top:1px solid #a58a55;border-bottom:1px solid #a58a55}
+body #catalogo:before{content:"";position:absolute;top:0;left:0;right:0;height:24px;pointer-events:none;background:radial-gradient(ellipse at 50% 0,#284d35 0 40%,transparent 43%) 0 0/60px 24px repeat-x,radial-gradient(circle at 15px 12px,#ffe4a2 0 3px,#c89a4c 4px,transparent 8px) 0 0/60px 24px repeat-x}
+body #catalogo .card{position:relative;border:1px solid #a98b55;background:linear-gradient(155deg,#233d30,#14271f);box-shadow:0 5px 20px #0003}
+body #catalogo .card:nth-child(4n+2){background:linear-gradient(155deg,#422b30,#242324)}
+body #catalogo .card:after{content:"✧";position:absolute;right:9px;top:7px;color:#e9c981;font-size:18px;z-index:2;pointer-events:none;text-shadow:0 1px 4px #000}
+body #catalogo .card small{color:#c4cfc4}
+body #catalogo .card .price{color:#f0d399}
+body #catalogo .card button{border-color:#c7a66b;color:#ffe4b1;background:#14271f}
+body #catalogo .filters button.active{background:#f1d28e;color:#18372a}
+body #catalogo .search-wrap input{border-color:#b49963}
+body .promo-band{border-color:#b49963;background:linear-gradient(120deg,#244634,#552e36)}
+body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
+.christmas-catalog-heading{text-align:center;color:#f1d28e;letter-spacing:2px;font-size:12px;margin:0 0 22px}
+@media(max-width:620px){body #catalogo .card:after{font-size:14px;right:6px;top:5px}.christmas-catalog-heading{font-size:10px;letter-spacing:1px}}
 </style></body></html>
