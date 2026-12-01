@@ -31,8 +31,8 @@
   <button id="openCart" class="cart" style="margin-left:auto" aria-label="Abrir carrito">Carrito <span id="cartCount">0</span></button>
 </header>
 <main>
-<section id="inicio" class="hero"><div class="hero-glow glow-a"></div><div class="hero-glow glow-b"></div><div class="hero-copy"><small>DESCUBRÍ · PROBÁ · ELEGÍ</small><h1>Tu perfume favorito,<br><em>en la medida perfecta.</em></h1><p>Descubrí nuevas fragancias sin comprar el frasco completo. Decants originales, preparados con cuidado y listos para acompañarte.</p><div class="hero-actions"><a class="btn" href="#catalogo">VER CATÁLOGO <span>→</span></a><a class="btn ghost" href="https://wa.me/59898993292" target="_blank" rel="noopener">HACÉ TU PEDIDO</a></div><div class="hero-note"><span>5 ML</span><i></i><span>10 ML</span><i></i><span>30 ML</span></div></div><div class="hero-art" aria-hidden="true"><div class="logo-watermark"><span class="wm-bottle"></span><b>COLONIA</b><small>DECANTS</small></div><div class="pedestal"></div><div class="bottle b1"><span></span></div><div class="bottle b2"><span></span></div><div class="bottle b3"><span></span></div><strong>Más fragancias.<br>Más historias.</strong></div></section>
-<section class="benefits compact-benefits" aria-label="Beneficios"><span>✓ 100% ORIGINALES</span><i></i><span>💧 5 / 10 / 15 ML</span><i></i><span>✦ PACKAGING ESPECIAL</span><i></i><span>🚚 ENVÍOS A TODO URUGUAY</span></section>
+<section id="inicio" class="hero"><div class="hero-glow glow-a"></div><div class="hero-glow glow-b"></div><div class="hero-copy"><small>✦ EDICIÓN NAVIDEÑA · 2026 ✦</small><h1>Esta Navidad,<br><em>regalá fragancias.</em></h1><p>Descubrí nuevas fragancias sin comprar el frasco completo. Decants originales, preparados con cuidado y listos para acompañarte.</p><div class="hero-actions"><a class="btn" href="#catalogo">VER CATÁLOGO <span>→</span></a><a class="btn ghost" href="https://wa.me/59898993292" target="_blank" rel="noopener">HACÉ TU PEDIDO</a></div><div class="hero-note"><span>5 ML</span><i></i><span>10 ML</span><i></i><span>30 ML</span></div></div><div class="hero-art" aria-hidden="true"><div class="logo-watermark"><span class="wm-bottle"></span><b>COLONIA</b><small>DECANTS</small></div><div class="pedestal"></div><div class="bottle b1"><span></span></div><div class="bottle b2"><span></span></div><div class="bottle b3"><span></span></div><strong>Más fragancias.<br>Más historias.</strong></div></section>
+<aside class="christmas-notice">🎄 <b>Prepará tus regalos con tiempo.</b> Se acercan las fiestas: armá tu combo de decants y anticipá tu pedido. ✨</aside><section class="benefits compact-benefits" aria-label="Beneficios"><span>✓ 100% ORIGINALES</span><i></i><span>💧 5 / 10 / 15 ML</span><i></i><span>✦ PACKAGING ESPECIAL</span><i></i><span>🚚 ENVÍOS A TODO URUGUAY</span></section>
 <section class="benefits compact-benefits" aria-label="Medios de pago" style="border-top:0;gap:22px;flex-wrap:wrap">
   <span style="font-weight:700;color:#d7ddd9">MEDIOS DE PAGO</span><i></i>
   <span style="gap:9px"><img src="mercadopago.svg" alt="Mercado Pago" style="width:38px;height:28px;object-fit:contain;border-radius:5px;background:#fff;padding:2px"><b style="font-size:11px;color:#e7ece9">Mercado Pago</b> · HASTA 12 CUOTAS</span><i></i>
@@ -129,4 +129,16 @@ if(nightOutProduct){nightOutProduct.image='images/9pm-night-out.jpg';render();}
  render();
 })();
 </script>
-</body></html>
+<style id="christmas-2026">
+body .topbar{background:#742b37!important;color:#fff5df!important}
+body #inicio.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 30%,#41634c 0,transparent 55%),linear-gradient(125deg,#102d25,#234638 65%,#152f28)!important;color:#fff9ed!important;border:1px solid #b99a58}
+body #inicio .hero-copy h1,body #inicio .hero-copy p,body #inicio .hero-copy small,body #inicio .hero-note,body #inicio .hero-art strong{color:#fff9ed!important}
+body #inicio .hero-copy h1 em{color:#f1ce88!important}
+body #inicio .hero-actions .btn:not(.ghost){background:#8d3542!important;color:white!important;border-color:#e2bd76!important}
+body #inicio .hero-actions .ghost{color:#fff9ed!important;border-color:#e2bd76!important}
+body #inicio:before{content:"";position:absolute;inset:0 0 auto;height:20px;pointer-events:none;z-index:3;background:radial-gradient(circle at 10px 8px,#fff2bd 0 3px,#e9bc63 4px,transparent 8px) 0 0/40px 20px repeat-x}
+body #inicio:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#fff9e8aa 1px,transparent 2px),radial-gradient(circle,#fff9e866 1px,transparent 2px);background-size:89px 113px,137px 83px;background-position:12px 18px,40px 65px;opacity:.5}
+.christmas-notice{background:#f9f0df;color:#63303a;border:1px solid #d6b67b;border-radius:12px;margin:12px auto;padding:12px 16px;text-align:center;font-size:14px;line-height:1.5}
+.christmas-notice b{color:#254b38}
+@media(max-width:620px){.christmas-notice{font-size:12px;margin:8px 0;padding:10px}body #inicio:before{height:14px}}
+</style></body></html>
