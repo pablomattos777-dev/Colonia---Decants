@@ -108,4 +108,15 @@ if(nightOutProduct){nightOutProduct.image='images/9pm-night-out.jpg';render();}
   if (typeof render === 'function') render();
 })();
 </script>
+<script>
+// Retirar Club de Nuit Intense (Man), sin afectar otras variantes.
+(() => {
+  if (typeof products === 'undefined' || !Array.isArray(products)) return;
+  const matches = name => /^(?:armaf\s+)?club\s+de\s+(?:la\s+)?nuit\s+intense(?:\s+man)?(?:\s+(?:edt|edp|armaf))*$/i.test(String(name || '').trim());
+  for (let i = products.length - 1; i >= 0; i--) {
+    if (matches(products[i].name)) products.splice(i, 1);
+  }
+  if (typeof render === 'function') render();
+})();
+</script>
 </body></html>
