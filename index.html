@@ -179,4 +179,13 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  if(typeof render==='function') render();
 })();
 </script>
+<script id="remove-hawas-fire">
+(() => {
+ if(typeof products==='undefined'||!Array.isArray(products)) return;
+ for(let i=products.length-1;i>=0;i--){
+  if(/\bhawas\s+fire\b/i.test(String(products[i].name||''))) products.splice(i,1);
+ }
+ if(typeof render==='function') render();
+})();
+</script>
 </body></html>
