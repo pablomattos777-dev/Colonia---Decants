@@ -249,4 +249,27 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="valentino-uomo-ruby-2026">
+(() => {
+ const name = "Valentino Uomo Ruby EDT – Born in Roma";
+ const data = {
+  name,
+  type: "Diseñador",
+  gender: "Hombre",
+  prices: priceSets["Diseñador"],
+  image: "s3020740-av-1-zoom.webp",
+  description: "Edición limitada masculina con frambuesa jugosa, lavanda aromática y un fondo amaderado cremoso.",
+  notes: "Acorde de frambuesa, corazón de lavanda y acorde de maderas cremosas",
+  stock: true
+ };
+ const existing = products.find(product => product.name === name);
+ if (existing) {
+  Object.assign(existing, data);
+ } else {
+  const id = products.reduce((max, product) => Math.max(max, product.id), 0) + 1;
+  products.push({ id, ...data });
+ }
+ render();
+})();
+</script>
 </body></html>
