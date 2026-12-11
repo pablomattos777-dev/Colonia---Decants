@@ -272,4 +272,13 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="armani-si-edp-intense-2026">
+(() => {
+ const name = "Sì EDP Intense - Giorgio Armani";
+ const data = {name,type:"Diseñador",gender:"Mujer",prices:priceSets["Diseñador"],image:"images/si-intense.jpg",description:"Fragancia femenina chipre ambarada, frutal y floral, con un fondo cálido de vainilla y té negro.",notes:"Grosella negra, rosa damascena, davana, vainilla bourbon y té negro",stock:true};
+ const existing = products.find(p => /\bs[iìí]\s+(?:(?:edp|eau de parfum)\s+)?intense\b/i.test(p.name));
+ if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ render();
+})();
+</script>
 </body></html>
