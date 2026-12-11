@@ -281,4 +281,12 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="rasasi-hawas-ice-2026">
+(() => {
+ const existing = products.find(p => /hawas\s+ice/i.test(p.name));
+ const data = {name:"Hawas Ice - Rasasi",type:"Árabe",gender:"Hombre",prices:priceSets["Árabe"],description:"Fragancia masculina fresca, frutal y aromática, ideal para días cálidos.",notes:"Manzana, bergamota, limón, anís estrellado, ciruela, flor de azahar, cardamomo, almizcle y ámbar",stock:true};
+ if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ render();
+})();
+</script>
 </body></html>
