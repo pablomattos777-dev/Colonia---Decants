@@ -291,7 +291,7 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
 </script>
 <script id="armaf-dunescape-2026">
 (() => {
- const data = {name:"Dunescape - Armaf",type:"Árabe",gender:"Unisex",prices:priceSets["Árabe"],image:"",description:"Fragancia fresca, cítrica y aromática, con matices frutales y un fondo amaderado, ideal para días cálidos.",notes:"Limón, mandarina, bergamota, naranja sanguina, jengibre, enebro, salvia, cashmeran, acorde ozónico, geranio, rosa, manzana, ámbar seco, almizcle y sándalo",stock:true};
+ const data = {name:"Dunescape - Armaf",type:"Árabe",gender:"Unisex",prices:priceSets["Árabe"],image:"Dunescape_Armaf_Extrait_de_Parfum_con_fondo.jpeg",description:"Fragancia fresca, cítrica y aromática, con matices frutales y un fondo amaderado, ideal para días cálidos.",notes:"Limón, mandarina, bergamota, naranja sanguina, jengibre, enebro, salvia, cashmeran, acorde ozónico, geranio, rosa, manzana, ámbar seco, almizcle y sándalo",stock:true};
  const existing = products.find(p => /dunescape/i.test(p.name));
  if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
  render();
