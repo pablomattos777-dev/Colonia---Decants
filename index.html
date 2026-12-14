@@ -305,4 +305,12 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="polo-blue-edt-2026">
+(() => {
+ const data = {name:"Polo Blue EDT - Ralph Lauren",type:"Diseñador",gender:"Hombre",prices:priceSets["Diseñador"],image:"",description:"Fragancia masculina aromática acuática, fresca y limpia, ideal para primavera, verano y uso diario.",notes:"Melón, pepino, mandarina, albahaca, salvia, geranio, almizcle, gamuza y maderas",stock:true};
+ const existing = products.find(p => /polo\s+blue\s+edt/i.test(p.name));
+ if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ render();
+})();
+</script>
 </body></html>
