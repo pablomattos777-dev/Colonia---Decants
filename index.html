@@ -307,8 +307,16 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
 </script>
 <script id="polo-blue-edt-2026">
 (() => {
- const data = {name:"Polo Blue EDT - Ralph Lauren",type:"Diseñador",gender:"Hombre",prices:priceSets["Diseñador"],image:"",description:"Fragancia masculina aromática acuática, fresca y limpia, ideal para primavera, verano y uso diario.",notes:"Melón, pepino, mandarina, albahaca, salvia, geranio, almizcle, gamuza y maderas",stock:true};
+ const data = {name:"Polo Blue EDT - Ralph Lauren",type:"Diseñador",gender:"Hombre",prices:priceSets["Diseñador"],image:"images/D_NQ_NP_910204-MLA112319104595_052026-O.webp",description:"Fragancia masculina aromática acuática, fresca y limpia, ideal para primavera, verano y uso diario.",notes:"Melón, pepino, mandarina, albahaca, salvia, geranio, almizcle, gamuza y maderas",stock:true};
  const existing = products.find(p => /polo\s+blue\s+edt/i.test(p.name));
+ if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ render();
+})();
+</script>
+<script id="valentino-uomo-intense-2026">
+(() => {
+ const data = {name:"Valentino Uomo Born in Roma Intense EDP",type:"Diseñador",gender:"Hombre",prices:priceSets["Diseñador"],image:"images/D_NQ_NP_993624-MLU78702860367_082024-O.webp",description:"Fragancia masculina ambarada, cálida y sensual, ideal para la noche.",notes:"Vainilla, lavanda y vetiver",stock:true};
+ const existing = products.find(p => /valentino.*(?:born in roma|uomo).*intense/i.test(p.name));
  if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
  render();
 })();
