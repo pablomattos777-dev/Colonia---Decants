@@ -321,4 +321,12 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="212-vip-black-edp-2026">
+(() => {
+ const data = {name:"212 VIP Black EDP - Carolina Herrera",type:"Diseñador",gender:"Hombre",prices:priceSets["Diseñador"],image:"",description:"Fragancia masculina aromática fougère, intensa y seductora, con un carácter dulce y especiado, ideal para salidas nocturnas.",notes:"Absenta, anís, hinojo, lavanda, vainilla negra y almizcle",stock:true};
+ const existing = products.find(p => /212\s+vip\s+black/i.test(p.name) && !/elixir/i.test(p.name));
+ if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ render();
+})();
+</script>
 </body></html>
