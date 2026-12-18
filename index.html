@@ -331,7 +331,7 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
 </script>
 <script id="eau-de-brun-2026">
 (() => {
- const data = {name:"Eau de Brun - French Avenue",type:"Árabe",gender:"Unisex",prices:priceSets["Árabe"],image:"",description:"Fragancia oriental cítrica, fresca y especiada, con un corazón aromático y un fondo cálido de vainilla y ámbar. Ideal para el uso diario.",notes:"Bergamota, limón, naranja sanguina, cardamomo, canela, flor de azahar, lavanda, haba tonka, Akigalawood, Rosyfolia, ámbar seco, vainilla, almizcle, Mahonial y Ebelia",stock:true};
+ const data = {name:"Eau de Brun - French Avenue",type:"Árabe",gender:"Unisex",prices:priceSets["Árabe"],image:"images/IMAGENESYAURAS_3_f9630f6a-fa84-4790-94bc-6434b86028b2_700x700.jpeg",description:"Fragancia oriental cítrica, fresca y especiada, con un corazón aromático y un fondo cálido de vainilla y ámbar. Ideal para el uso diario.",notes:"Bergamota, limón, naranja sanguina, cardamomo, canela, flor de azahar, lavanda, haba tonka, Akigalawood, Rosyfolia, ámbar seco, vainilla, almizcle, Mahonial y Ebelia",stock:true};
  const existing = products.find(p => /eau de brun/i.test(p.name));
  if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
  render();
