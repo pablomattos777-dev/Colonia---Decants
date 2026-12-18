@@ -337,4 +337,12 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="asad-bourbon-2026">
+(() => {
+ const data = {name:"Asad Bourbon - Lattafa",type:"Árabe",gender:"Unisex",prices:priceSets["Árabe"],image:"",description:"Fragancia ambarada, dulce y especiada, con un corazón de cacao y un fondo cálido de vainilla Bourbon. Ideal para salidas nocturnas y días frescos.",notes:"Pimienta rosa, lavanda, ciruela mirabel, cacao, davana, nuez moscada, vetiver, vainilla Bourbon y ámbar",stock:true};
+ const existing = products.find(p => /asad\s+bourbon/i.test(p.name));
+ if(existing) Object.assign(existing,data); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ render();
+})();
+</script>
 </body></html>
