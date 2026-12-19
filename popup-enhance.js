@@ -3,7 +3,6 @@
     "Rayhaan Nocturno Elixir":"Eau de Parfum masculina de Rayhaan, amaderada y ambarada. Abre con sándalo, sigue con un corazón de ámbar y se asienta sobre un fondo de maderas y ládano.",
     "Art of Universe Lattafa":"Eau de Parfum unisex de Lattafa Pride. Fresca, cítrica y frutal, con mandarina, bergamota, menta y jengibre en la salida; pera y flor de azahar en el corazón, sobre un fondo suave de almizcle, ámbar y cedro.",
     "Vintage Radio Lattafa":"Eau de Parfum unisex de Lattafa. Aromática, frutal y amaderada, con lavanda, salvia y bergamota en la salida; ciruela, palo santo y pimienta negra en el corazón, sobre un fondo de sándalo y oud.",
-    "Club de Nuit Intenso Fuego Armaf":"Eau de Parfum de Armaf, cítrica, frutal y amaderada. Bergamota, pomelo y mandarina se combinan con piña tostada y ciruela; un corazón de lavanda, geranio y flores solares descansa sobre cedro, miel, haba tonka, vainilla y almizcle.",
     "Afnan Supremacy Collector’s Edition":"Eau de Parfum de Afnan con una salida frutal de piña, bergamota y manzana, acompañada de un toque de flores blancas.",
     "L’Eau d’Issey Eau & Magnolia":"Eau de Toilette Intense femenina de Issey Miyake. Floral, fresca y delicada, con bergamota, magnolia y un fondo suave de sándalo y almizcles. Luminosa y envolvente para todos los días.",
     "L’Eau d’Issey Pour Homme Sport":"Eau de Toilette masculina de Issey Miyake. Cítrica y amaderada, con pomelo y bergamota, un corazón de nuez moscada y cuero, y un fondo de vetiver, cedro y ámbar gris. Fresca y enérgica para todos los días.",
