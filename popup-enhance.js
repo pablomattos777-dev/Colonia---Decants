@@ -2,7 +2,13 @@
   // Conservar la ficha existente de 9 PM y su imagen, indicando la concentración.
   const ninePm = products.find(p => p.name === '9 PM Afnan');
   if (ninePm) ninePm.name = '9 PM EDP - Afnan';
+  // Alta de Jean Lowe Vibe; imagen pendiente de incorporar desde el repositorio.
+  const vibeName = 'Jean Lowe Vibe - Maison Alhambra';
+  if (!products.some(p => /jean\s+lowe\s+vibe/i.test(p.name))) {
+    products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:vibeName,type:'Árabe',gender:'Unisex',prices:priceSets['Árabe'],image:null,inStock:true});
+  }
   const descriptions = {
+    'Jean Lowe Vibe - Maison Alhambra':'Eau de Parfum unisex, cítrica y aromática. Abre con limón, naranja y menta; combina albaricoque, albahaca y rosa de mayo, sobre un fondo de higo, dátiles y semilla de ambreta. Fresca y frutal, ideal para días cálidos.',
     "Rayhaan Nocturno Elixir":"Eau de Parfum masculina de Rayhaan, amaderada y ambarada. Abre con sándalo, sigue con un corazón de ámbar y se asienta sobre un fondo de maderas y ládano.",
     "Art of Universe Lattafa":"Eau de Parfum unisex de Lattafa Pride. Fresca, cítrica y frutal, con mandarina, bergamota, menta y jengibre en la salida; pera y flor de azahar en el corazón, sobre un fondo suave de almizcle, ámbar y cedro.",
     "Vintage Radio Lattafa":"Eau de Parfum unisex de Lattafa. Aromática, frutal y amaderada, con lavanda, salvia y bergamota en la salida; ciruela, palo santo y pimienta negra en el corazón, sobre un fondo de sándalo y oud.",
