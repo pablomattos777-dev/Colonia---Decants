@@ -2,10 +2,10 @@
   // Conservar la ficha existente de 9 PM y su imagen, indicando la concentración.
   const ninePm = products.find(p => p.name === '9 PM Afnan');
   if (ninePm) ninePm.name = '9 PM EDP - Afnan';
-  // Alta de Jean Lowe Vibe; imagen pendiente de incorporar desde el repositorio.
+  // Alta de Jean Lowe Vibe con imagen del repositorio.
   const vibeName = 'Jean Lowe Vibe - Maison Alhambra';
   if (!products.some(p => /jean\s+lowe\s+vibe/i.test(p.name))) {
-    products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:vibeName,type:'Árabe',gender:'Unisex',prices:priceSets['Árabe'],image:null,inStock:true});
+    products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:vibeName,type:'Árabe',gender:'Unisex',prices:priceSets['Árabe'],image:'images/jean-lowe-vibe-eau-de-parfum-maison-alhambra.jpg',inStock:true});
   }
   // Alta de Emaan de Lattafa con imagen del repositorio.
   const emaanName = 'Emaan EDP - Lattafa';
