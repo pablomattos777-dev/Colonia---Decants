@@ -7,10 +7,10 @@
   if (!products.some(p => /jean\s+lowe\s+vibe/i.test(p.name))) {
     products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:vibeName,type:'Árabe',gender:'Unisex',prices:priceSets['Árabe'],image:null,inStock:true});
   }
-  // Alta de Emaan de Lattafa; imagen pendiente de incorporar.
+  // Alta de Emaan de Lattafa con imagen del repositorio.
   const emaanName = 'Emaan EDP - Lattafa';
   if (!products.some(p => /\b(?:emaan|imaan|iman)\b/i.test(p.name) && /lattafa/i.test(p.name))) {
-    products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:emaanName,type:'Árabe',gender:'Mujer',prices:priceSets['Árabe'],image:null,inStock:true});
+    products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:emaanName,type:'Árabe',gender:'Mujer',prices:priceSets['Árabe'],image:'images/emaan-lattafa-06-creativa.avif',inStock:true});
   }
   const descriptions = {
     'Emaan EDP - Lattafa':'Eau de Parfum femenina de perfil chipre floral. Combina bergamota, grosella negra y azahar con un corazón de nardos, jazmín y caléndula, sobre una base de vainilla, almizcle blanco, cedro y pachulí. Floral, luminosa y envolvente.',
