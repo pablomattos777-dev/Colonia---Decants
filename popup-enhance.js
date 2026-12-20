@@ -7,7 +7,13 @@
   if (!products.some(p => /jean\s+lowe\s+vibe/i.test(p.name))) {
     products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:vibeName,type:'Árabe',gender:'Unisex',prices:priceSets['Árabe'],image:null,inStock:true});
   }
+  // Alta de Emaan de Lattafa; imagen pendiente de incorporar.
+  const emaanName = 'Emaan EDP - Lattafa';
+  if (!products.some(p => /\b(?:emaan|imaan|iman)\b/i.test(p.name) && /lattafa/i.test(p.name))) {
+    products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,name:emaanName,type:'Árabe',gender:'Mujer',prices:priceSets['Árabe'],image:null,inStock:true});
+  }
   const descriptions = {
+    'Emaan EDP - Lattafa':'Eau de Parfum femenina de perfil chipre floral. Combina bergamota, grosella negra y azahar con un corazón de nardos, jazmín y caléndula, sobre una base de vainilla, almizcle blanco, cedro y pachulí. Floral, luminosa y envolvente.',
     'Jean Lowe Vibe - Maison Alhambra':'Eau de Parfum unisex, cítrica y aromática. Abre con limón, naranja y menta; combina albaricoque, albahaca y rosa de mayo, sobre un fondo de higo, dátiles y semilla de ambreta. Fresca y frutal, ideal para días cálidos.',
     "Rayhaan Nocturno Elixir":"Eau de Parfum masculina de Rayhaan, amaderada y ambarada. Abre con sándalo, sigue con un corazón de ámbar y se asienta sobre un fondo de maderas y ládano.",
     "Art of Universe Lattafa":"Eau de Parfum unisex de Lattafa Pride. Fresca, cítrica y frutal, con mandarina, bergamota, menta y jengibre en la salida; pera y flor de azahar en el corazón, sobre un fondo suave de almizcle, ámbar y cedro.",
