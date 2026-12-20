@@ -1,4 +1,7 @@
 (() => {
+  // Conservar la ficha existente de 9 PM y su imagen, indicando la concentración.
+  const ninePm = products.find(p => p.name === '9 PM Afnan');
+  if (ninePm) ninePm.name = '9 PM EDP - Afnan';
   const descriptions = {
     "Rayhaan Nocturno Elixir":"Eau de Parfum masculina de Rayhaan, amaderada y ambarada. Abre con sándalo, sigue con un corazón de ámbar y se asienta sobre un fondo de maderas y ládano.",
     "Art of Universe Lattafa":"Eau de Parfum unisex de Lattafa Pride. Fresca, cítrica y frutal, con mandarina, bergamota, menta y jengibre en la salida; pera y flor de azahar en el corazón, sobre un fondo suave de almizcle, ámbar y cedro.",
@@ -58,7 +61,7 @@
     'Odyssey Homme':'Ambarada, especiada y cálida, elegante y envolvente para la noche.',
     'Glacier Bold':'Dulce, aromática y tropical, intensa y seductora.',
     'Safari Breeze':'Fresca, aromática y frutal, con un perfil liviano y moderno.',
-    '9 PM Afnan':'Dulce, frutal y especiada, potente y juvenil para salidas nocturnas.',
+    '9 PM EDP - Afnan':'Eau de Parfum masculina de Afnan. Dulce, frutal y especiada, potente y juvenil para salidas nocturnas.',
     'Dubai Night Midnight':'Dulce, especiada y ambarada, oscura, intensa y muy nocturna.',
     'Hawas Malibú':'Fresca, tropical y frutal, vibrante y perfecta para clima cálido.',
     'Atlas Lattafa':'Marina, salina y potente, con un perfil fresco y de gran duración.',
