@@ -390,6 +390,21 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="9am-pour-femme-afnan-2026">
+(() => {
+ const data = {name:"9AM Pour Femme - Afnan",type:"Árabe",gender:"Mujer",prices:priceSets["Árabe"],image:null,description:"Fragancia femenina cítrica y frutal, fresca y luminosa, con mandarina, bergamota y pomelo, un corazón de grosella negra y frambuesa, y un fondo de almizcle, naranja y ámbar.",notes:"Mandarina, bergamota, pomelo, grosella negra, frambuesa, almizcle, naranja y ámbar",inStock:true};
+ const existing = products.find(p => /9\s*am\s+pour\s+femme/i.test(p.name));
+ if(existing) Object.assign(existing,{...data,image:existing.image||data.image}); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ const previousOpen = window.openProduct;
+ window.openProduct = id => {
+   previousOpen(id);
+   const p = products.find(item => item.id === id);
+   const description = document.getElementById('modalDescription');
+   if(p && p.name===data.name && description) description.textContent = data.description;
+ };
+ render();
+})();
+</script>
 <!-- Suspensión temporal de 30 ml. Las tarifas originales se conservan en priceSets. -->
 <style id="temporary-30ml-style">
 #modal .sizes{grid-template-columns:repeat(2,1fr)!important}
