@@ -360,6 +360,21 @@ body footer{border-color:#a58a55;background:#142c23;color:#d0c6b0}
  render();
 })();
 </script>
+<script id="hawas-london-rasasi-2026">
+(() => {
+ const data = {name:"Hawas London - Rasasi",type:"Árabe",gender:"Unisex",prices:priceSets["Árabe"],image:null,description:"Fragancia floral, especiada y ambarada, con una apertura de pera, azafrán y pimienta rosa, un corazón de rosa, flores blancas e incienso, y un fondo cálido de maderas claras, ámbar, almizcle y vainilla.",notes:"Pera, azafrán, pimienta rosa, rosa, flores blancas, incienso, maderas claras, ámbar, almizcle y vainilla",inStock:true};
+ const existing = products.find(p => /hawas\s+london/i.test(p.name));
+ if(existing) Object.assign(existing,{...data,image:existing.image||data.image}); else products.push({id:products.reduce((m,p)=>Math.max(m,p.id),0)+1,...data});
+ const previousOpen = window.openProduct;
+ window.openProduct = id => {
+   previousOpen(id);
+   const p = products.find(item => item.id === id);
+   const description = document.getElementById('modalDescription');
+   if(p && p.name===data.name && description) description.textContent = data.description;
+ };
+ render();
+})();
+</script>
 <!-- Suspensión temporal de 30 ml. Las tarifas originales se conservan en priceSets. -->
 <style id="temporary-30ml-style">
 #modal .sizes{grid-template-columns:repeat(2,1fr)!important}
